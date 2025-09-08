@@ -65,6 +65,7 @@ input{
     font-size: 1rem;
     background: #fafafa;
     color: #2d3748;
+    transition: border-color 0.3s ease;
 }
 
 input:focus{
